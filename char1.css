@@ -1,0 +1,78 @@
+
+body{
+    background-color: black;
+}
+
+.circl1{
+    margin: 100px;
+    width: 40px;
+    height: 40px;
+    border-top: 30px solid blue;
+    border-bottom: 30px solid blue;
+    border-right: 30px solid blue;
+    border-left: 30px solid blue;
+    border-radius: 50%;
+    display: inline-block;
+    margin-left: 600px;
+}
+.circl2{
+    margin: 100px;
+    width: 40px;
+    height: 40px;
+    border-top: 30px solid blue;
+    border-bottom: 30px solid blue;
+    border-right: 30px solid blue;
+    border-left: 30px solid blue;
+    border-radius: 50%;
+    display: inline-block;
+}
+.circl1 + .circl2{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.circl3{
+    width: 0px;
+    height: 0px;
+    margin-top: 66px;
+    margin-left: -88px;
+    border-top: 30px solid  transparent;
+    border-bottom: 50px solid blue;
+    border-right: 30px solid transparent;
+    border-left: 30px solid transparent;  
+    display: inline-block;
+    position:absolute;
+    rotate: -100deg;
+}
+
+.circl4{
+    width: 0px;
+    height: 0px;
+    margin-left: -300px;
+    margin-top: 64px;
+    border-top: 30px solid transparent;
+    border-bottom: 50px solid blue;
+    border-right: 30px solid transparent;
+    border-left: 30px solid transparent;  
+    display: inline-block;
+    position:absolute;
+    rotate: 100deg;
+}
+.circl5{
+    width: 0px;
+    height: 0px;
+    margin-top: 187px;
+    margin-left: -290px;
+    border-top: 60px solid blue;
+    border-bottom: 30px solid transparent;
+    border-right: 30px solid transparent;
+    border-left: 30px solid transparent;  
+    display: inline-block;
+    position:absolute;
+    rotate: 713deg;
+}
+h1{
+    color: blue;
+    font-size: 60px;
+    text-align: center;
+}
+
